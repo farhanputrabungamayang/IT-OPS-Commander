@@ -12,7 +12,7 @@ import webbrowser # <--- Tambahan buat fitur buka browser
 
 # --- KONFIGURASI ---
 # ⚠️ JANGAN LUPA: Pas nanti upload ke GitHub, Token ini DIGANTI jadi 'YOUR_TOKEN_HERE'
-TOKEN = 'MASUKKAN_TOKEN_TELEGRAM_ANDA_DISINI'
+TOKEN = 'YOUR_TELEGRAM_BOT_TOKEN_HERE'
 bot = telebot.TeleBot(TOKEN)
 
 print("🤖 IT-OPS COMMANDER V3.0 ONLINE...")
